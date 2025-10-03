@@ -1,0 +1,29 @@
+.flex-container{
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    height: 200px;
+    background-color: #f3f3f3;
+    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    border-radius: 120px;
+}
+.box{
+background: black;
+color: white;
+padding: 20px;
+
+}
+
+
+.box:nth-child(1){
+    flex-grow: 2;
+}
+.box:nth-child(2){
+    flex-grow: 1;
+}
+.box:nth-child(3){
+    flex-grow: 1;
+}

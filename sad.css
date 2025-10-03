@@ -1,0 +1,14 @@
+.spiner{
+    background-color: orangered;
+    height: 200px;
+    width: 200px;
+    border-radius: 150px;
+    border-top: 20px white;
+    border: 25px solid indigo;
+    animation: ani 2.5s linear infinite
+}
+@keyframes ani{
+    to{
+        transform: rotate(360edge);
+    }
+}
